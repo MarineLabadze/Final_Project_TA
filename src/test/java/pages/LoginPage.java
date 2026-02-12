@@ -7,7 +7,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 public class LoginPage extends BasePage {
 
     private By loginText = By.xpath("//h2[text()='Login to your account']");
-    private By emailInput = By.xpath("//input[@data-qa='login-email']");
+    private By emailInputLogin = By.xpath("//input[@data-qa='login-email']");
     private By passwordInput = By.name("password");
     private By loginButton = By.xpath("//button[@data-qa='login-button']");
     private By loggedInText = By.xpath("//li/a[contains(text(),'Logged in as')]");
@@ -24,7 +24,7 @@ public class LoginPage extends BasePage {
     }
 
     public LoginPage enterEmail(String email) {
-        type(emailInput, email);
+        type(emailInputLogin, email);
         return this;
     }
 

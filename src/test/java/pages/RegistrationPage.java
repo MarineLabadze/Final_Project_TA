@@ -8,7 +8,7 @@ public class RegistrationPage extends BasePage {
 
     private By newUserText = By.xpath("//h2[text()='New User Signup!']");
     private By nameInput = By.name("name");
-    private By emailInput = By.xpath("//input[@data-qa='signup-email']");
+    private By emailInputSignUp = By.xpath("//input[@data-qa='signup-email']");
     private By signUpButton = By.xpath("//button[@data-qa='signup-button']");
     private By accountInfoText = By.xpath("//h2/b[text()='Enter Account Information']");
     private By titleMrs = By.id("id_gender2");
@@ -50,7 +50,7 @@ public class RegistrationPage extends BasePage {
     }
 
     public RegistrationPage enterEmail(String email) {
-        type(emailInput, email);
+        type(emailInputSignUp, email);
         return this;
     }
 
