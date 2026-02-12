@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Automation Test Suite">
+
+    <listeners>
+        <listener class-name="utils.AllureScreenshotListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <!-- API Tests -->
+    <test name="API Tests">
+        <classes>
+            <class name="ApiTests.ProductsApiTest"/>
+            <class name="ApiTests.UserApiTest"/>
+        </classes>
+    </test>
+
+    <!-- UI Tests -->
+    <test name="UI Tests">
+        <classes>
+            <class name="UITests.RegistrationTest"/>
+            <class name="UITests.LoginTest"/>
+            <class name="UITests.LoginFailTest"/>
+            <class name="UITests.LogoutTest"/>
+            <class name="UITests.RegisterExistingEmailTest"/>
+            <class name="UITests.ProductsTest"/>
+            <class name="UITests.AddInCartTest"/>
+            <class name="UITests.SubscriptionVerificationTest"/>
+            <class name="UITests.RemoveProductsFromCartTest"/>
+            <class name="UITests.ViewCategoryTest"/>
+        </classes>
+    </test>
+
+</suite>
