@@ -7,14 +7,6 @@
         <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
     </listeners>
 
-    <!-- API Tests -->
-    <test name="API Tests">
-        <classes>
-            <class name="ApiTests.ProductsApiTest"/>
-            <class name="ApiTests.UserApiTest"/>
-        </classes>
-    </test>
-
     <!-- UI Tests -->
     <test name="UI Tests">
         <classes>
@@ -28,6 +20,14 @@
             <class name="UITests.SubscriptionVerificationTest"/>
             <class name="UITests.RemoveProductsFromCartTest"/>
             <class name="UITests.ViewCategoryTest"/>
+        </classes>
+    </test>
+
+    <!-- API Tests -->
+    <test name="API Tests">
+        <classes>
+            <class name="ApiTests.ProductsApiTest"/>
+            <class name="ApiTests.UserApiTest"/>
         </classes>
     </test>
 
